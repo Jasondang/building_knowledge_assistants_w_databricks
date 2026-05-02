@@ -13,7 +13,7 @@ from databricks.sdk import WorkspaceClient
 # ==============================================================================
 
 # Unity Catalog namespace for all assets
-CATALOG = "agent_bootcamp"
+CATALOG = "development"
 SCHEMA = "knowledge_assistant"
 
 # Full qualified namespace
